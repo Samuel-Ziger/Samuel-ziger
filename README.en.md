@@ -181,7 +181,7 @@ Content on phishing, social engineering, OSINT and best practices for protecting
 
 ## `05 / credentials`
 
-**5 exam-based certifications**, **43 course completion certificates**, and **1 event participation certificate** documented in the [certificate portfolio](https://github.com/Samuel-Ziger/Certificado).
+**5 exam-based certifications**, **44 course completion certificates**, and **1 event participation certificate** documented in the [certificate portfolio](https://github.com/Samuel-Ziger/Certificado).
 
 ### API-RTA · Certified API Red Team Analyst
 
@@ -338,6 +338,7 @@ Training in offensive security, systems, networking, development and artificial 
 <details>
 <summary><strong>Artificial intelligence and prompt engineering</strong></summary>
 
+- **[LLM Hacking - Exploiting Artificial Intelligence](https://github.com/Samuel-Ziger/Certificado/blob/main/IA/LLM%20HACKING%20-%20Explora%C3%A7%C3%A3o%20de%20Intelig%C3%AAncia%20Artificiais.pdf)** — Solyd Offensive Security · 1 Dec 2026 · 5 h · [Verify](https://solyd.com.br/verificar/7l5c7hKi7q).
 - **[Prompt Engineering Techniques](https://github.com/Samuel-Ziger/Certificado/blob/main/IA/T%C3%A9cnicas%20de%20Engenharia%20De%20prompt.pdf)** — DIO · Mar/2026.
 - **[Introduction to Prompt Engineering](https://github.com/Samuel-Ziger/Certificado/blob/main/IA/Introdu%C3%A7%C3%A3o%20%C3%A0%20Engenharia%20de%20prompts.pdf)** — DIO · Mar/2026.
 - **[Large Language Model Fundamentals](https://github.com/Samuel-Ziger/Certificado/blob/main/IA/Fundamentos%20de%20Modelos%20de%20Linguagem%20de%20Grande%20Escala.pdf)** — DIO · Mar/2026.
