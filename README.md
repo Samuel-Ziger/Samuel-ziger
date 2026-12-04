@@ -181,7 +181,7 @@ Conteúdo sobre phishing, engenharia social, OSINT e boas práticas para protege
 
 ## `05 / credentials`
 
-**5 certificações com exame**, **44 certificados de conclusão de curso** e **1 certificado de participação em evento** documentados no [portfólio de certificados](https://github.com/Samuel-Ziger/Certificado).
+**5 certificações com exame**, **45 certificados de conclusão de curso** e **1 certificado de participação em evento** documentados no [portfólio de certificados](https://github.com/Samuel-Ziger/Certificado).
 
 ### API-RTA · Certified API Red Team Analyst
 
@@ -268,7 +268,7 @@ Participação em evento online de compartilhamento de conhecimentos em seguran�
 
 ### Cursos por área
 
-Formações em segurança ofensiva, sistemas, redes, desenvolvimento e inteligência artificial. Cada título abre o respectivo certificado; os links de validação disponíveis acompanham o curso.
+Formações em segurança ofensiva, sistemas, redes, desenvolvimento, inteligência artificial e eletrônica. Cada título abre o respectivo certificado; os links de validação disponíveis acompanham o curso.
 
 <details>
 <summary><strong>Pentest, reconhecimento, Bug Bounty e engenharia social</strong></summary>
@@ -310,8 +310,9 @@ Formações em segurança ofensiva, sistemas, redes, desenvolvimento e inteligê
 </details>
 
 <details>
-<summary><strong>Fundamentos de segurança</strong></summary>
+<summary><strong>Fundamentos de segurança e eletrônica</strong></summary>
 
+- **[Fundamentos de Eletrônica](https://github.com/Samuel-Ziger/Certificado/blob/main/Fundamentos/Fundamentos%20de%20Eletr%C3%B4nica.pdf)** — Solyd Offensive Security · 04/12/2026 · 17 h 20 min · [Validar](https://solyd.com.br/verificar/JQEt4ukVjb).
 - **[Introdução ao Hacking e Pentest 3.0](https://github.com/Samuel-Ziger/Certificado/blob/main/Fundamentos/Introdu%C3%A7%C3%A3o%20ao%20Hacking%20e%20Pentest%203.0.pdf)** — Solyd Offensive Security · 17/11/2026 · 16 h · [Validar](https://solyd.com.br/verificar/RuhBwezrRL).
 - **[Fundamentos de Análise e Desenvolvimento de Malwares](https://github.com/Samuel-Ziger/Certificado/blob/main/Fundamentos/Fundamentos%20de%20An%C3%A1lise%20e%20Desenvolvimento%20de%20Malware.pdf)** — Solyd Offensive Security · nov/2026 · 26 h 40 min · [Validar](https://solyd.com.br/verificar/Hbfs04kAPI).
 - **[Fundamentos de Assembly para Pentester e Desenvolvimento de Exploits](https://github.com/Samuel-Ziger/Certificado/blob/main/Fundamentos/Fundamentos%20de%20Assembly%20para%20Pentester.pdf)** — Solyd Offensive Security · nov/2026 · 13 h 20 min · [Validar](https://solyd.com.br/verificar/84DAC5sQFi).
