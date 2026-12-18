@@ -15,6 +15,8 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Samuel-Ziger/Certificado/blob/main/Pentest/C3SA.pdf"><img src="./assets/c3sa.svg" height="38" alt="C3SA — Certified Cyber Security Analyst, CyberWarFare Labs" /></a>
+  &nbsp;
   <a href="https://github.com/Samuel-Ziger/Certificado/blob/main/Web/API-RTA.pdf"><img src="./assets/api-rta.svg" height="38" alt="API-RTA — Certified API Red Team Analyst, CyberWarFare Labs" /></a>
   &nbsp;
   <a href="https://github.com/Samuel-Ziger/Certificado/blob/main/Pentest/CRTA.pdf"><img src="./assets/crta.svg" height="38" alt="CRTA — Certified Red Team Analyst, CyberWarFare Labs" /></a>
@@ -73,7 +75,7 @@ Minha formação em segurança de APIs complementa essa atuação, conectando o 
 name: Samuel Ziger
 roles: [Pentester, Security Researcher, Full Stack Developer]
 focus: [Web Security, API Security, Recon, OSINT, Red Team, Automation]
-credentials: [API-RTA, CRTA, SYCP]
+credentials: [C3SA, API-RTA, CRTA, SYCP]
 approach: "Compreender a causa. Validar o impacto. Apoiar a correção."
 ```
 
@@ -181,7 +183,16 @@ Conteúdo sobre phishing, engenharia social, OSINT e boas práticas para protege
 
 ## `05 / credentials`
 
-**5 certificações com exame**, **46 certificados de conclusão de curso** e **1 certificado de participação em evento** documentados no [portfólio de certificados](https://github.com/Samuel-Ziger/Certificado).
+**6 certificações com exame**, **46 certificados de conclusão de curso** e **1 certificado de participação em evento** documentados no [portfólio de certificados](https://github.com/Samuel-Ziger/Certificado).
+
+### C3SA · Certified Cyber Security Analyst
+
+**CyberWarFare Labs** · Emitida em **18 de dezembro de 2026**<br />
+**Credencial:** `C3SA-6b24905c1bfbeb7cf081c67b`
+
+Certificação prática em análise de segurança cibernética, com avaliação de identificação de ameaças, resposta a incidentes e aplicação de controles de proteção em ambientes corporativos.
+
+**[Ver certificado C3SA →](https://github.com/Samuel-Ziger/Certificado/blob/main/Pentest/C3SA.pdf)**
 
 ### API-RTA · Certified API Red Team Analyst
 
