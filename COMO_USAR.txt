@@ -15,7 +15,7 @@ CONTEÚDO DO PACOTE
 
 README.md — perfil em português.
 README.en.md — perfil em inglês.
-assets/banner.png — banner original em preto, grafite e vermelho.
+assets/banner.png — banner 2400x800: janelas de terminal em perspectiva à esquerda e nome em pixel com glitch à direita, em preto, grafite e vermelho.
 assets/terminal.svg — terminal animado com quatro frentes de atuação.
 assets/c3sa.svg, assets/api-rta.svg, assets/crta.svg e assets/sycp.svg — badges das certificações práticas.
 assets/ibsec-fundamentals.svg e assets/ibsec-awareness.svg — badges das certificações IBSEC.
