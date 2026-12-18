@@ -45,6 +45,7 @@ O certificado de participação no #_4root WebTalks 2026 (8 h, realizado em 17 e
 O curso LLM Hacking - Exploração de Inteligências Artificiais (Solyd, 5 h, 01/12/2026) foi incluído no bloco de Inteligência artificial e engenharia de prompts, com o PDF e a validação oficial. O título segue o cabeçalho do certificado.
 O curso Fundamentos de Eletrônica (Solyd, 17 h 20 min, 04/12/2026) foi incluído no bloco de Fundamentos de segurança e eletrônica, com o PDF e a validação oficial, e nos currículos gerais em português e inglês.
 O curso Gadgets para Pentest e Red Team (Solyd, 14 h 40 min, 04/12/2026) foi incluído no bloco de Pentest, com o PDF e a validação oficial, e na formação complementar de Red Team dos currículos gerais em português e inglês.
+Uma nova seção "06 / competitions" foi criada entre certificações e formação, com a colocação em dois CTFs da Solyd: 4º lugar na 10ª edição (5.300 pontos) e 16º lugar na 9ª edição (4.250 pontos). As seções seguintes (learning, knowledge, telemetry, connect) foram renumeradas de 07 a 10.
 As duas prévias HTML acompanham o conteúdo atualizado dos READMEs.
 
 PERSONALIZAÇÃO

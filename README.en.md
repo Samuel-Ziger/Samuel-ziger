@@ -51,6 +51,7 @@
   <a href="#toolbox">STACK</a> &nbsp; / &nbsp;
   <a href="#experience">EXPERIENCE</a> &nbsp; / &nbsp;
   <a href="#credentials">CERTIFICATIONS</a> &nbsp; / &nbsp;
+  <a href="#competitions">CTF</a> &nbsp; / &nbsp;
   <a href="#learning">EDUCATION</a> &nbsp; / &nbsp;
   <a href="#knowledge">KNOWLEDGE</a> &nbsp; / &nbsp;
   <a href="#telemetry">ACTIVITY</a> &nbsp; / &nbsp;
@@ -250,9 +251,24 @@ Participation in ISC2’s candidate program, holding **ISC2 Candidate** status.
 
 ---
 
+<a name="competitions"></a>
+
+## `06 / competitions`
+
+Participation in offensive security CTFs (Capture the Flag), with exploitation challenges, attack logic, and OSINT.
+
+| Edition | Placement | Score | Status |
+| :--- | ---: | ---: | :--- |
+| **Solyd CTF — 10th Edition** | 4th place | 5,300 points | Finished |
+| **Solyd CTF — 9th Edition** | 16th place | 4,250 points | Finished |
+
+Progressed from 16th to 4th place between the two most recent editions of the Solyd Offensive Security CTF.
+
+---
+
 <a name="learning"></a>
 
-## `06 / learning`
+## `07 / learning`
 
 ### Cisco Networking Academy
 
@@ -363,7 +379,7 @@ Training in offensive security, systems, networking, development, artificial int
 
 <a name="knowledge"></a>
 
-## `07 / knowledge`
+## `08 / knowledge`
 
 Through **Zona de Segurança Digital**, I create content to help people recognize scams and protect their accounts, data and transactions.
 
@@ -375,7 +391,7 @@ This work covers phishing, social engineering, authentication, Pix, privacy and 
 
 <a name="telemetry"></a>
 
-## `08 / telemetry`
+## `09 / telemetry`
 
 **[Public repositories](https://github.com/Samuel-Ziger?tab=repositories)** · **[Profile activity](https://github.com/Samuel-Ziger)**
 
@@ -406,7 +422,7 @@ The languages shown reflect the code in public repositories and do not, on their
 
 <a name="contact"></a>
 
-## `09 / connect`
+## `10 / connect`
 
 **Security, development and research. Let's talk.**
 
